@@ -1,0 +1,11 @@
+# === Files ===
+# Ignore all CSV files
+*.csv
+
+.DS_Store
+
+.ipynb_checkpoints/
+
+test/
+test_top/
+train/
